@@ -100,6 +100,8 @@ I received both my M.S. and B.S. degrees from Xidian University in 2026 and 2023
 - *2023.09*: &nbsp;I began my MEng study in Information and Communication Engineering at **XIDIAN University**. -->
 
 <div class="compact-news" markdown="1">
+  
+- **[2026.12]** Two paper about Continue Learning are accepted by AAAI'27!
 
 - **[2026.11]** One paper about ReID is accepted by TCSVT'26!
 
